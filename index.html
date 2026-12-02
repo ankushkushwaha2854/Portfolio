@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Your Name – Data Scientist & ML Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&family=Newsreader:ital,wght@0,400;0,600;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="logo" href="#top">Your Name</a>
+        <a class="l" href="#projects">Projects</a><a class="l" href="#blog">Blog</a><a class="l"
+          href="#skills">Skills</a><a class="l" href="#contact">Contact</a>
+        <button class="tb" id="theme" aria-label="Toggle dark mode">Theme</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
+    <div class="hero">
+      <div>
+        <h1>I turn messy data into models that ship.</h1>
+        <p class="lead">Hi, I’m Your Name, a data scientist and machine learning engineer. I build forecasting, language
+          and vision systems, and the pipelines that keep them running in production.</p>
+        <div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="#blog">Read my
+            blog</a></div>
+      </div>
+      <div class="lab">
+        <canvas id="cv" width="520" height="520"
+          aria-label="Interactive k-means clustering demo. Click to add points."></canvas>
+        <div class="cap"><span id="status">k-means, live. Click to add data.</span><button id="reset">New data</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div><b>25+</b><span>models in production</span></div>
+      <div><b>4 yrs</b><span>building ML systems</span></div>
+      <div><b>12</b><span>articles published</span></div>
+      <div><b>3</b><span>open-source tools</span></div>
+    </div>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <p class="sub">Replace these sample projects with your own work.</p>
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="ml">Machine
+          learning</button><button aria-pressed="false" data-f="nlp">NLP</button><button aria-pressed="false"
+          data-f="cv">Vision</button><button aria-pressed="false" data-f="mlops">MLOps</button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section id="blog">
+      <h2>Blog</h2>
+      <p class="sub">Notes on what I build, break and learn.</p>
+      <div class="posts" id="posts"></div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <p class="sub">Tools I use every week.</p>
+      <div class="skills">
+        <div>
+          <h3>Modeling</h3>
+          <ul>
+            <li>scikit-learn</li>
+            <li>XGBoost</li>
+            <li>PyTorch</li>
+            <li>TensorFlow</li>
+            <li>Hugging Face</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Data</h3>
+          <ul>
+            <li>Python</li>
+            <li>SQL</li>
+            <li>Pandas</li>
+            <li>Spark</li>
+            <li>dbt</li>
+          </ul>
+        </div>
+        <div>
+          <h3>MLOps</h3>
+          <ul>
+            <li>Docker</li>
+            <li>MLflow</li>
+            <li>Airflow</li>
+            <li>FastAPI</li>
+            <li>AWS</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Communication</h3>
+          <ul>
+            <li>Streamlit</li>
+            <li>Tableau</li>
+            <li>A/B testing</li>
+            <li>Technical writing</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact">
+        <h2>Let’s build something useful</h2>
+        <p>I’m open to full-time roles, consulting and collaboration. Email me and I’ll reply within two days.</p>
+        <a class="btn" href="mailto:you@example.com">you@example.com</a>
+        <div class="links"><a href="#">GitHub</a><a href="#">LinkedIn</a><a href="#">Kaggle</a><a href="#">Resume
+            (PDF)</a></div>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Your Name. Built with care and a little k-means.</footer>
+
+  <script>
+    var projects = [
+      { t: "ml", n: "Demand forecasting engine", d: "Gradient-boosted model that predicts weekly demand for 3,000 products.", r: "Cut forecast error by 18%", g: ["Python", "XGBoost", "Airflow"] },
+      { t: "nlp", n: "Support ticket classifier", d: "Fine-tuned transformer that routes customer tickets to the right team.", r: "92% accuracy, 4x faster triage", g: ["PyTorch", "Hugging Face", "FastAPI"] },
+      { t: "cv", n: "Defect detection on the line", d: "Computer vision model that spots surface defects from factory camera feeds.", r: "Caught 96% of defects", g: ["PyTorch", "OpenCV", "ONNX"] },
+      { t: "mlops", n: "One-click ML deployment", d: "Template that takes a trained model to a monitored API with CI/CD.", r: "Deploy time: 2 days to 20 minutes", g: ["Docker", "MLflow", "GitHub Actions"] },
+      { t: "ml", n: "Customer churn insights", d: "Explainable churn model with a dashboard the retention team uses daily.", r: "Saved an estimated $400k a year", g: ["scikit-learn", "SHAP", "Streamlit"] },
+      { t: "nlp", n: "Document Q&A assistant", d: "Retrieval-augmented chatbot that answers questions from internal PDFs.", r: "Used by 300+ staff", g: ["LLMs", "Vector DB", "LangChain"] }
+    ];
+    var posts = [
+      { d: "2026-11-14", t: "Why my model worked in the notebook and failed in production", x: "Five data leaks and drift bugs I’ve hit, and how I now catch them early.", m: "8 min" },
+      { d: "2026-10-02", t: "A gentle guide to evaluating LLM apps", x: "Simple test sets and metrics that tell you if your changes actually help.", m: "11 min" },
+      { d: "2026-08-19", t: "Feature stores: do you really need one?", x: "A practical look at when the extra infrastructure pays for itself.", m: "6 min" },
+      { d: "2026-06-30", t: "Forecasting with limited history", x: "What I do when a product has only three months of sales data.", m: "7 min" }
+    ];
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c] }) }
+    var grid = document.getElementById("grid");
+    function showProjects(f) {
+      grid.innerHTML = projects.filter(function (p) { return f === "all" || p.t === f }).map(function (p) {
+        return '<article class="card" data-t="' + p.t + '"><h3>' + esc(p.n) + '</h3><p>' + esc(p.d) + '</p><div class="res">' + esc(p.r) + '</div><div class="tags">' + p.g.map(function (g) { return '<span>' + esc(g) + '</span>' }).join("") + '</div><a class="go" href="#">View on GitHub</a></article>'
+      }).join("")
+    }
+    showProjects("all");
+    document.querySelectorAll(".filters button").forEach(function (b) {
+      b.addEventListener("click", function () {
+        document.querySelectorAll(".filters button").forEach(function (x) { x.setAttribute("aria-pressed", "false") });
+        b.setAttribute("aria-pressed", "true"); showProjects(b.dataset.f)
+      })
+    });
+    document.getElementById("posts").innerHTML = posts.map(function (p) {
+      var dt = new Date(p.d).toLocaleDateString("en", { month: "short", day: "numeric", year: "numeric" });
+      return '<a class="post" href="#"><time datetime="' + p.d + '">' + dt + '</time><div><h3>' + esc(p.t) + '</h3><p>' + esc(p.x) + '</p></div><span class="rt">' + p.m + ' read</span></a>'
+    }).join("");
+
+    // theme toggle
+    var root = document.documentElement;
+    document.getElementById("theme").addEventListener("click", function () {
+      var dark = root.dataset.theme === "dark";
+      root.dataset.theme = dark ? "light" : "dark"; draw()
+    });
+
+    // k-means demo
+    var cv = document.getElementById("cv"), ctx = cv.getContext("2d"), W = 520, pts = [], cen = [], K = 3, iter = 0, timer = null;
+    var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function css(v) { return getComputedStyle(root).getPropertyValue(v).trim() }
+    function rnd() { return (Math.random() + Math.random() + Math.random() - 1.5) / 1.5 }
+    function init() {
+      pts = []; var bs = [[.25, .3], [.7, .28], [.5, .75]];
+      bs.forEach(function (b) { for (var i = 0; i < 45; i++)pts.push({ x: b[0] * W + rnd() * 60, y: b[1] * W + rnd() * 60, k: -1 }) });
+      cen = []; for (var k = 0; k < K; k++)cen.push({ x: W * (.2 + Math.random() * .6), y: W * (.2 + Math.random() * .6) });
+      iter = 0; assign(); draw(); status("Starting from random centroids"); run()
+    }
+    function assign() { var ch = false; pts.forEach(function (p) { var best = 0, bd = 1e9; cen.forEach(function (c, i) { var d = (p.x - c.x) * (p.x - c.x) + (p.y - c.y) * (p.y - c.y); if (d < bd) { bd = d; best = i } }); if (p.k !== best) { ch = true; p.k = best } }); return ch }
+    function move() { cen.forEach(function (c, i) { var s = pts.filter(function (p) { return p.k === i }); if (s.length) { c.x = s.reduce(function (a, p) { return a + p.x }, 0) / s.length; c.y = s.reduce(function (a, p) { return a + p.y }, 0) / s.length } }) }
+    function status(t) { document.getElementById("status").textContent = t }
+    function step() {
+      move(); var ch = assign(); iter++; draw();
+      if (!ch) { status("Converged after " + iter + " steps. Click to add points."); clearInterval(timer); timer = null } else status("Step " + iter + ": centroids moving")
+    }
+    function run() { clearInterval(timer); timer = setInterval(step, reduce ? 1500 : 650) }
+    function draw() {
+      ctx.clearRect(0, 0, W, W); var cols = [css("--a"), css("--b"), css("--c")];
+      ctx.fillStyle = css("--bg"); ctx.fillRect(0, 0, W, W);
+      pts.forEach(function (p) { ctx.beginPath(); ctx.arc(p.x, p.y, 6, 0, 7); ctx.fillStyle = p.k < 0 ? css("--muted") : cols[p.k]; ctx.globalAlpha = .8; ctx.fill() });
+      ctx.globalAlpha = 1;
+      cen.forEach(function (c, i) { ctx.beginPath(); ctx.arc(c.x, c.y, 13, 0, 7); ctx.fillStyle = css("--surface"); ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = cols[i]; ctx.stroke() })
+    }
+    cv.addEventListener("click", function (e) {
+      var r = cv.getBoundingClientRect();
+      pts.push({ x: (e.clientX - r.left) / r.width * W, y: (e.clientY - r.top) / r.height * W, k: -1 }); assign(); draw(); run()
+    });
+    document.getElementById("reset").addEventListener("click", init);
+    init();
+  </script>
+</body>
+
+</html>
